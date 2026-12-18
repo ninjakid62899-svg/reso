@@ -1,8 +1,3 @@
---[[
-	FLUXY — Resonance Obsidian + OP Kicks
-	Clean Resonance + maxed kick speed/aggression
-	Blob Kick Player keybind + KickServer + LoopKick
-]]
 pcall(function()
 	local g = (getgenv and getgenv()) or _G
 	g.ResonanceRunning = false
